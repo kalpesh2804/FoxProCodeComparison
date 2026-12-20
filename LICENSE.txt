@@ -1,0 +1,24 @@
+Visual FoxPro Code Comparison Tool - Freeware License
+Copyright (c) 2026 SamKalp Labs LLP (contact@sam-kalp.com). All rights reserved.
+
+1. GRANT OF LICENSE
+SamKalp Labs LLP grants you a non-exclusive, royalty-free license to download,
+install, and use the Visual FoxPro Code Comparison Tool for personal, educational,
+and commercial purposes.
+
+2. RESTRICTIONS
+You may not modify, patch, decompile, disassemble, reverse engineer, strip the
+digital signature from, or redistribute modified copies of this software.
+Redistribution is permitted only in its original, unmodified, digitally signed
+form as published by SamKalp Labs LLP.
+
+3. NO WARRANTY
+This software is provided "AS IS", without warranty of any kind, express or
+implied, including but not limited to the warranties of merchantability, fitness
+for a particular purpose, and non-infringement. In no event shall SamKalp Labs LLP
+be liable for any claim, damages, or other liability arising from the use of this
+software.
+
+4. CONTACT
+SamKalp Labs LLP
+Email: contact@sam-kalp.com
