@@ -2,10 +2,6 @@
 
 A fast, standalone Windows desktop utility for comparing **Visual FoxPro (VFP)** source code, visual class libraries, forms, reports, menus, projects, databases, and table schemas — **with zero prerequisites**.
 
-> **Developed By:** SamKalp Labs LLP  
-> **Contact:** [contact@sam-kalp.com](mailto:contact@sam-kalp.com)  
-> **License:** Freeware — Provided "as-is" without warranty of any kind.
-
 ---
 
 ## Download
@@ -36,7 +32,6 @@ A fast, standalone Windows desktop utility for comparing **Visual FoxPro (VFP)**
 - **Built-in Code Search (`Find Code` tab):** Search any FoxPro folder independently across `.PRG`, `.SCX`, `.VCX`, `.FRX`, `.MNX`, `.PJX`, `.DBC`, and `.H` files with case/whole-word/regex support and live highlighted preview.
 - **Persistent Path History:** Remembers recently used Left, Right, and Search folders in `%LOCALAPPDATA%\FoxProCodeComparison\path_history.json` with dropdown history and inline autocomplete.
 - **HTML Report Export:** Generate shareable summary reports for code reviews and release audits.
-- **Digitally Signed & Tamper-Protected:** Signed with **SamKalp Labs LLP**'s commercial code-signing certificate (Certum / DigiCert timestamp) and protected by runtime Authenticode integrity verification.
 
 ---
 
